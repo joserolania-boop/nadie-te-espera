@@ -109,6 +109,14 @@ footer p{max-width:60em;margin-top:.5em}
  .portada h1{font-size:min(20svh,40vw)}
  .texto h2{font-size:min(26svh,30vw)}.texto p{min-height:7em}
 }
+.aviso{position:fixed;z-index:10;inset:auto 0 0;background:var(--crema);color:var(--tinta);border-top:4px solid var(--brasa);padding:1rem clamp(1rem,4vw,3rem);font-size:1.05rem;line-height:1.4;display:flex;flex-wrap:wrap;gap:.7rem 1.5rem;align-items:center;justify-content:space-between;max-height:60svh;overflow:auto}
+.aviso[hidden]{display:none}
+.aviso>div{flex:1 1 24em}.aviso details{margin-top:.3rem;max-width:none;font-size:.95rem}.aviso details p{margin-top:.4em}
+.aviso span{display:flex;gap:.7rem}
+.aviso button{font:700 1.1rem/1.2 Alegreya,Georgia,serif;padding:.6rem 1.4rem .7rem;border:2px solid var(--tinta);background:var(--tinta);color:var(--crema);cursor:pointer}
+.aviso button:hover{background:var(--brasa);border-color:var(--brasa)}
+.aviso button:focus-visible,.enlace:focus-visible{outline:3px solid var(--brasa);outline-offset:3px}
+.enlace{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
 </style>
 </head>
 <body>
@@ -139,7 +147,7 @@ footer p{max-width:60em;margin-top:.5em}
 <section class="casa"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/casa-m.webp"><img src="img/casa.webp" alt="Una cafetera y una taza junto a la ventana" loading=lazy decoding="async"></picture><p>…el universo de Malick estaba contenido en esas cuatro paredes que ahora él y su madre ocupaban.</p></section>
 <section class="libro" id="libro">
 <div class="venta"><h2><span>Lee su</span> <span>historia</span></h2>
-<div class="compra"><a href="https://www.amazon.es/dp/B0HNGM7FQ5">Comprar en Amazon</a><a href="https://tienda.hilosdeemociones.es/products/nadie-te-espera">Comprar en la editorial</a></div>
+<div class="compra"><a href="https://www.amazon.es/dp/B0HNGM7FQ5" data-cuenta="AW-18086754071/Ee8oCI7an9cdEJfut7BD">Comprar en Amazon</a><a href="https://tienda.hilosdeemociones.es/products/nadie-te-espera" data-cuenta="AW-18086754071/SWwyCJHan9cdEJfut7BD">Comprar en la editorial</a></div>
 <p>Malick, el protagonista de esta historia, es un joven senegalés que, como tantos otros jóvenes en el mundo, busca sentirse realizado y ayudar a su familia. Solo que, en su caso, para conseguirlo, necesitará atravesar miles de kilómetros en un viaje lleno de peligros para que su madre dependiente pueda tener una vida digna.</p>
 <p>No es la típica historia con principio, nudo y desenlace. Es el retrato de una vida, de sus heridas y esperanzas; un recorrido íntimo por los sentimientos, los silencios y las decisiones que marcan un destino.</p></div>
 <img src="img/libro.webp" alt="Portada de Nadie te espera" width="372" height="610">
@@ -151,7 +159,11 @@ footer p{max-width:60em;margin-top:.5em}
 <p>Filólogo de formación, investigador por elección. En 2026 publiqué <em>Nadie te espera</em>, un libro de no ficción que reconstruye el viaje de un inmigrante senegalés a España. Nació de años de escuchar, de estar cerca, de creer que algunas historias merecen ser contadas aunque nadie las haya pedido.</p>
 <p>Escribo sobre libros en <a href="https://rinconesdepapel.com/">Rincones de papel</a>.</p></section>
 </main>
-<footer><p>Nadie te espera, Editorial Hilos de Emociones, 2026. ISBN 979-13-991172-5-7.</p><p>Las frases de esta página son del libro. Imágenes hechas a partir de fotografías de <a href="https://www.pexels.com/photo/fishermen-with-fishing-boat-on-sea-shore-in-senegal-18189731/">Amaury Michaux</a>, <a href="https://www.pexels.com/photo/tranquil-dark-blue-ocean-waves-at-dusk-32635228/">Oswald Tenorio</a>, <a href="https://www.pexels.com/photo/crowd-standing-with-arms-raised-on-concert-17851093/">el jusuf</a>, <a href="https://www.pexels.com/photo/a-broken-concrete-boardwalk-on-lake-on-a-foggy-day-6778149/">Ольга Сидорина</a>, <a href="https://www.pexels.com/photo/winter-night-walk-in-snowy-european-city-41288938/">Krzysztof Jaworski Fotograf</a>, <a href="https://www.pexels.com/photo/expansive-olive-grove-under-clear-blue-sky-39108345/">Taha Bensalmia</a>, <a href="https://www.pexels.com/photo/vibrant-street-scene-at-la-taberna-del-gongora-in-seville-35550991/">Nick Gorniok</a>, <a href="https://www.pexels.com/photo/outdoor-terrace-with-wicker-patio-chairs-and-tables-32460015/">Haberdoedas Photography</a>, <a href="https://www.pexels.com/photo/coffee-pot-and-a-cup-on-a-window-sill-25542632/">Letícia Alvares</a>, <a href="https://www.pexels.com/photo/lonely-tree-on-a-field-25130454/">Charmain Jansen van Rensburg</a>, en Pexels.</p></footer>
+<footer><p>Nadie te espera, Editorial Hilos de Emociones, 2026. ISBN 979-13-991172-5-7.</p><p>Las frases de esta página son del libro. Imágenes hechas a partir de fotografías de <a href="https://www.pexels.com/photo/fishermen-with-fishing-boat-on-sea-shore-in-senegal-18189731/">Amaury Michaux</a>, <a href="https://www.pexels.com/photo/tranquil-dark-blue-ocean-waves-at-dusk-32635228/">Oswald Tenorio</a>, <a href="https://www.pexels.com/photo/crowd-standing-with-arms-raised-on-concert-17851093/">el jusuf</a>, <a href="https://www.pexels.com/photo/a-broken-concrete-boardwalk-on-lake-on-a-foggy-day-6778149/">Ольга Сидорина</a>, <a href="https://www.pexels.com/photo/winter-night-walk-in-snowy-european-city-41288938/">Krzysztof Jaworski Fotograf</a>, <a href="https://www.pexels.com/photo/expansive-olive-grove-under-clear-blue-sky-39108345/">Taha Bensalmia</a>, <a href="https://www.pexels.com/photo/vibrant-street-scene-at-la-taberna-del-gongora-in-seville-35550991/">Nick Gorniok</a>, <a href="https://www.pexels.com/photo/outdoor-terrace-with-wicker-patio-chairs-and-tables-32460015/">Haberdoedas Photography</a>, <a href="https://www.pexels.com/photo/coffee-pot-and-a-cup-on-a-window-sill-25542632/">Letícia Alvares</a>, <a href="https://www.pexels.com/photo/lonely-tree-on-a-field-25130454/">Charmain Jansen van Rensburg</a>, en Pexels.</p><p><button class="enlace" id="cookies">Cookies</button></p></footer>
+<div class="aviso" id="aviso" role="region" aria-label="Aviso de cookies" hidden>
+<div>¿Me dejas saber si pulsas «Comprar»? Uso cookies de Google para ver si los anuncios del libro funcionan.
+<details><summary>Más información</summary><p>El responsable de esta página es José Rolanía Navarro. Si aceptas, Google guarda cookies en tu navegador (_gcl_au y _gcl_aw, hasta 90 días) y recibe el aviso de que has pulsado un botón de compra. No se usan para enseñarte anuncios personalizados. Si no aceptas, no se carga nada y la página funciona igual. Puedes cambiar de idea en «Cookies», al final de la página. <a href="https://policies.google.com/technologies/partner-sites?hl=es">Cómo usa Google estos datos</a>.</p></details></div>
+<span><button data-ok="no">Rechazar</button><button data-ok="si">Aceptar</button></span></div>
 <script>
 // La marea: la ola de la portada sube con el scroll y tapa lo esperado con lo encontrado.
 if(document.documentElement.classList.contains('viva')){
@@ -176,6 +188,34 @@ if(document.documentElement.classList.contains('viva')){
  const ojo=new IntersectionObserver(es=>{for(const i of es){const s=S.find(s=>s.e===i.target);s.ve=i.isIntersecting;if(!s.ve)s.p=null}if(!pide)pide=requestAnimationFrame(pinta)});
  mide();S.forEach(s=>ojo.observe(s.e));addEventListener('resize',mide);
  document.querySelector('.baja').onclick=e=>{e.preventDefault();S[0].e.scrollIntoView({behavior:'smooth'})};
+}
+
+// Medición de los botones de compra: solo se pregunta a quien llega desde un anuncio y nada de Google se carga sin su sí.
+{
+ const K='medir',av=document.getElementById('aviso'),lee=()=>{try{return localStorage.getItem(K)}catch{return null}};
+ const carga=()=>{
+  if(window.gtag)return;
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+  gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'denied',analytics_storage:'denied'});
+  gtag('js',new Date());gtag('config','AW-18086754071',{allow_ad_personalization_signals:false});
+  document.head.append(Object.assign(document.createElement('script'),{async:true,src:'https://www.googletagmanager.com/gtag/js?id=AW-18086754071'}));
+ };
+ if(lee()==='si')carga();
+ else if(!lee()&&/[?&](gclid|gbraid|wbraid)=/.test(location.search))av.hidden=false;
+ document.getElementById('cookies').onclick=()=>{av.hidden=false;av.querySelector('button').focus()};
+ av.onclick=e=>{
+  const v=e.target.dataset.ok;if(!v)return;
+  const antes=lee();try{localStorage.setItem(K,v)}catch{}av.hidden=true;
+  if(v==='si')carga();
+  else if(antes==='si'){for(const n of ['_gcl_au','_gcl_aw','_gcl_gs'])for(const d of ['',';domain=.rinconesdepapel.com',';domain=.libro.rinconesdepapel.com'])document.cookie=n+'=;max-age=0;path=/'+d;location.reload()}
+ };
+ for(const a of document.querySelectorAll('[data-cuenta]'))a.addEventListener('click',e=>{
+  if(!window.gtag)return;
+  const nueva=e.ctrlKey||e.metaKey||e.shiftKey;let ido=nueva;
+  const ir=()=>{if(!ido){ido=true;location.href=a.href}};
+  if(!nueva){e.preventDefault();setTimeout(ir,700)}   // si Google tarda, se va igual a la tienda
+  gtag('event','conversion',{send_to:a.dataset.cuenta,event_callback:ir});
+ });
 }
 </script>
 </body>
