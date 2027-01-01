@@ -117,6 +117,12 @@ footer p{max-width:60em;margin-top:.5em}
 .aviso button:hover{background:var(--brasa);border-color:var(--brasa)}
 .aviso button:focus-visible,.enlace:focus-visible{outline:3px solid var(--brasa);outline-offset:3px}
 .enlace{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+/* Compra en la portada: los botones del final quedan a 15 pantallas en el móvil */
+.portada .compra{position:relative;justify-content:center;gap:.7rem;margin:1.1rem 1.3rem 0}
+.portada .compra a{background:var(--claro);color:var(--tinta);border-color:var(--tinta)}
+.portada .compra a:first-child{background:var(--tinta);color:var(--crema)}
+.portada .compra a:hover{background:var(--crema);color:var(--tinta)}
+@media(max-width:760px){.portada{place-items:start center;padding-top:5.2rem}.portada h1{font-size:min(11.5svh,27vw)!important}.portada .compra a{flex:0 1 19rem;padding:.6rem 1rem .7rem;font-size:1.2rem}.portada .cenefa{opacity:.45}}
 </style>
 </head>
 <body>
@@ -124,7 +130,7 @@ footer p{max-width:60em;margin-top:.5em}
 <main>
 <header class="portada">
 <i class="cenefa"></i><img class="baobab" src="img/baobab.webp" alt="">
-<div><h1><span>Nadie</span><span>te</span><span>espera</span></h1><p>El viaje de Malick, de Saint-Louis a España.<br>José Rolanía Navarro</p><a class="baja" href="#viaje">Desliza y acompaña a Malick<svg viewBox="0 0 24 30" width="26" height="32" aria-hidden="true"><path d="M12 2v24M3 17l9 9 9-9" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div><h1><span>Nadie</span><span>te</span><span>espera</span></h1><p>El viaje de Malick, de Saint-Louis a España.<br>José Rolanía Navarro</p><div class="compra"><a href="https://www.amazon.es/dp/B0HNGM7FQ5" data-cuenta="AW-18086754071/Ee8oCI7an9cdEJfut7BD">Comprar en Amazon</a><a href="https://tienda.hilosdeemociones.es/products/nadie-te-espera" data-cuenta="AW-18086754071/SWwyCJHan9cdEJfut7BD">Comprar en la editorial</a></div><a class="baja" href="#viaje">Desliza y acompaña a Malick<svg viewBox="0 0 24 30" width="26" height="32" aria-hidden="true"><path d="M12 2v24M3 17l9 9 9-9" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 <i class="cenefa abajo"></i>
 </header>
 
@@ -163,7 +169,7 @@ footer p{max-width:60em;margin-top:.5em}
 <footer><p>Nadie te espera, Editorial Hilos de Emociones, 2026. ISBN 979-13-991172-5-7.</p><p>Las frases de esta página son del libro. Imágenes hechas a partir de fotografías de <a href="https://www.pexels.com/photo/fishermen-with-fishing-boat-on-sea-shore-in-senegal-18189731/">Amaury Michaux</a>, <a href="https://www.pexels.com/photo/tranquil-dark-blue-ocean-waves-at-dusk-32635228/">Oswald Tenorio</a>, <a href="https://www.pexels.com/photo/crowd-standing-with-arms-raised-on-concert-17851093/">el jusuf</a>, <a href="https://www.pexels.com/photo/a-broken-concrete-boardwalk-on-lake-on-a-foggy-day-6778149/">Ольга Сидорина</a>, <a href="https://www.pexels.com/photo/winter-night-walk-in-snowy-european-city-41288938/">Krzysztof Jaworski Fotograf</a>, <a href="https://www.pexels.com/photo/expansive-olive-grove-under-clear-blue-sky-39108345/">Taha Bensalmia</a>, <a href="https://www.pexels.com/photo/vibrant-street-scene-at-la-taberna-del-gongora-in-seville-35550991/">Nick Gorniok</a>, <a href="https://www.pexels.com/photo/outdoor-terrace-with-wicker-patio-chairs-and-tables-32460015/">Haberdoedas Photography</a>, <a href="https://www.pexels.com/photo/coffee-pot-and-a-cup-on-a-window-sill-25542632/">Letícia Alvares</a>, <a href="https://www.pexels.com/photo/lonely-tree-on-a-field-25130454/">Charmain Jansen van Rensburg</a>, en Pexels.</p><p><button class="enlace" id="cookies">Cookies</button></p></footer>
 <div class="aviso" id="aviso" role="region" aria-label="Aviso de cookies" hidden>
 <div>Esta página usa cookies para medir sus anuncios.
-<details><summary>Más información</summary><p>El responsable de esta página es José Rolanía Navarro. Si aceptas, Google guarda cookies en tu navegador (_gcl_au y _gcl_aw, hasta 90 días) y recibe el aviso de que has pulsado un botón de compra. No se usan para enseñarte anuncios personalizados. Si no aceptas, no se carga nada y la página funciona igual. Puedes cambiar de idea en «Cookies», al final de la página. <a href="https://policies.google.com/technologies/partner-sites?hl=es">Cómo usa Google estos datos</a>.</p></details></div>
+<details><summary>Más información</summary><p>El responsable de esta página es José Rolanía Navarro. Si aceptas, Google guarda cookies en tu navegador (_gcl_au y _gcl_aw, hasta 90 días) y recibe el aviso de que has entrado, de si te quedas 30 segundos, de si llegas a los botones de compra del final y de si pulsas alguno. No se usan para enseñarte anuncios personalizados. Si no aceptas, no se carga nada y la página funciona igual. Puedes cambiar de idea en «Cookies», al final de la página. <a href="https://policies.google.com/technologies/partner-sites?hl=es">Cómo usa Google estos datos</a>.</p></details></div>
 <span><button data-ok="no">Rechazar</button><button data-ok="si">Aceptar</button></span></div>
 <script>
 // La marea: la ola de la portada sube con el scroll y tapa lo esperado con lo encontrado.
@@ -191,15 +197,20 @@ if(document.documentElement.classList.contains('viva')){
  document.querySelector('.baja').onclick=e=>{e.preventDefault();S[0].e.scrollIntoView({behavior:'smooth'})};
 }
 
-// Medición de los botones de compra: solo se pregunta a quien llega desde un anuncio y nada de Google se carga sin su sí.
+// Medición de la visita y de los botones de compra: solo se pregunta a quien llega desde un anuncio y nada de Google se carga sin su sí.
 {
  const K='medir',av=document.getElementById('aviso'),lee=()=>{try{return localStorage.getItem(K)}catch{return null}};
+ let seg=0;setInterval(()=>{if(!document.hidden&&++seg===30)avisa('30')},1000);   // segundos con la página a la vista
+ const CU={entra:'7b6yCOL2ldodEJfut7BD','30':'WnUVCOX2ldodEJfut7BD',botones:'ja4zCOj2ldodEJfut7BD'};
+ const avisa=q=>{if(window.gtag)gtag('event','conversion',{send_to:'AW-18086754071/'+CU[q]})};
+ let vistos=false;new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){vistos=true;o.disconnect();avisa('botones')}}).observe(document.querySelector('#libro .compra'));
  const carga=()=>{
   if(window.gtag)return;
   window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
   gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'denied',analytics_storage:'denied'});
   gtag('js',new Date());gtag('config','AW-18086754071',{allow_ad_personalization_signals:false});
   document.head.append(Object.assign(document.createElement('script'),{async:true,src:'https://www.googletagmanager.com/gtag/js?id=AW-18086754071'}));
+  avisa('entra');if(seg>=30)avisa('30');if(vistos)avisa('botones');   // lo ocurrido antes de aceptar
  };
  if(lee()==='si')carga();
  else if(!lee()&&/[?&](gclid|gbraid|wbraid)=/.test(location.search))av.hidden=false;
